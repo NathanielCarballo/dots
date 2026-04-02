@@ -1,0 +1,22 @@
+*{
+    font-family: "Noto Sans", "Symbols Nerd Font";
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+}
+window#waybar {
+    background-color: rgba(15, 15, 15, 0.85);
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+#workspaces button {
+    padding: 0 10px;
+    color: #888888;
+}
+#workspaces button.active {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+#clock, #cpu, #memory, #network {
+    padding: 0 15px;
+}

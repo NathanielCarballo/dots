@@ -1,0 +1,17 @@
+window {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border: 2px solid #444444;
+}
+#input {
+    background-color: #2d2d2d;
+    color: #ffffff;
+    border: none;
+    margin: 10px;
+}
+#inner-box {
+    margin: 5px;
+}
+#selected {
+    background-color: #444444;
+}
