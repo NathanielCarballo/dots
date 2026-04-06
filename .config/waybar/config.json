@@ -6,7 +6,11 @@
     "modules-center": ["clock"],
     "modules-right": ["network","cpu", "memory", "tray"],
     "hyprland/workspaces": {
-        "format": "{name}"
+        "format": "{name}",
+        "on-click": "activate",
+        "all-outputs": true,
+        "sort-by-number": true,
+        l
     },
     "clock": {
         "format": "{:%H:%M | %a %d}",
